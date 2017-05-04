@@ -1,1 +1,1 @@
-Welcome to the agorawiki wiki!
+Welcome to the Agora Wiki!
